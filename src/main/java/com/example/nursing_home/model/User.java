@@ -40,14 +40,6 @@ public class User {
     @Column(name = "phone_number")
     private String phoneNumber;
 
-//    @Lob
-//    @Column(name = "face_token", columnDefinition = "LONGTEXT")
-//    private String faceToken;
-
-//    @Lob
-//    @Column(name = "face_descriptor", columnDefinition = "LONGTEXT")
-//    private String faceDescriptor;
-
     @Column(name = "is_active", nullable = false)
     private Boolean isActive;
 
